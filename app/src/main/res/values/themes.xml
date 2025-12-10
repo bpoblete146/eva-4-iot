@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyApplications" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.MyApplications" parent="Base.Theme.MyApplications" />
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <!-- El fondo de la pantalla de inicio -->
+        <item name="windowSplashScreenBackground">@android:color/black</item>
+        <!-- La imagen que se mostrará (tu flecha) -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_arrow</item>
+        <!-- El tema que se usará cuando la app termine de cargar -->
+        <item name="postSplashScreenTheme">@style/Theme.MyApplications</item>
+    </style>
+</resources>
